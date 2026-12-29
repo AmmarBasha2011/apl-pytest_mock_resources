@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pytest_mock_resources للغة APL
 
 مكتبة pytest_mock_resources للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_mock_resources`.
